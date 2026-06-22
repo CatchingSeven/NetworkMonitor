@@ -1,5 +1,7 @@
 package io.github.catchingseven.netmonitor;
 
+import io.github.catchingseven.netmonitor.core.CaptureState;
+import io.github.catchingseven.netmonitor.ui.DashboardController;
 import javafx.application.Application;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Parent;
@@ -18,11 +20,12 @@ import java.util.concurrent.TimeoutException;
 import io.github.catchingseven.netmonitor.engine.NetworkCaptureEngine;
 
 public class Main {
-
-
-
-
     public static void main(String[] args)  {
+        CaptureState captureState = new CaptureState();
+        NetworkCaptureEngine networkCaptureEngine = new NetworkCaptureEngine(captureState);
+        DashboardController controller = new DashboardController();
+        controller.setCaptureState(captureState);
+
 
 
 
