@@ -28,11 +28,11 @@ public class PacketModel {
         return sourceIp;
     }
 
-    public String destIp(){
+    public String getDestIp(){
         return destIp;
     }
 
-    public String protocol(){
+    public String getProtocol(){
         return protocol;
     }
 
